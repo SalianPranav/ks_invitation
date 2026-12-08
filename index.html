@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kishor & Sajitha · Wedding Reception</title>
+<meta name="description" content="You are cordially invited to the wedding reception of Kishor & Sajitha — Sunday, 10 January, The Ocean Pearl, Mangaluru.">
+<meta property="og:title" content="Kishor & Sajitha · Wedding Reception">
+<meta property="og:description" content="Sunday, 10 January · 7:00 PM onwards · The Ocean Pearl, Mangaluru">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#5a0f1e;--wine2:#7a1a2e;--gold:#c9a24b;--gold2:#e6c978;--cream:#fbf5e6;--ink:#3a1a20}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:'Cormorant Garamond',serif;font-size:19px;color:var(--ink);background:var(--cream);line-height:1.6}
+.script{font-family:'Great Vibes',cursive;font-weight:400}
+section{padding:64px 20px;text-align:center}
+.wrap{max-width:720px;margin:auto}
+h2{font-family:'Great Vibes',cursive;font-weight:400;font-size:2.6rem;color:var(--wine);margin-bottom:6px}
+.rule{width:90px;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:10px auto 26px}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:radial-gradient(circle at 50% 0,var(--wine2),var(--wine) 70%);color:var(--cream);position:relative;padding:40px 20px}
+.hero:before{content:"";position:absolute;inset:14px;border:1.5px solid var(--gold);border-radius:200px 200px 12px 12px;pointer-events:none}
+.hero .ganesh{color:var(--gold2);letter-spacing:.08em;margin-bottom:28px}
+.hero .small{letter-spacing:.3em;text-transform:uppercase;font-size:.8rem;color:var(--gold2)}
+.hero h1{text-align:center;font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(3.2rem,12vw,6rem);line-height:1.1;margin:14px 0}
+.hero h1 span{color:var(--gold2);font-size:.6em;display:block;text-align:center}
+.hero .when{margin-top:18px;font-size:1.25rem}
+.hero a.down{margin-top:36px;color:var(--gold2);text-decoration:none;font-size:.85rem;letter-spacing:.25em;text-transform:uppercase}
+.card{background:#fff;border:1px solid var(--gold);border-radius:14px;padding:26px 22px;box-shadow:0 6px 24px rgba(90,15,30,.08)}
+.alt{background:#f4ead2}
+.dark{background:var(--wine);color:var(--cream)}.dark h2{color:var(--gold2)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:10px}
+.grid b{display:block;color:var(--wine);font-size:.8rem;letter-spacing:.2em;text-transform:uppercase}
+.grid p{font-size:1.25rem}
+.btn{display:inline-block;padding:12px 28px;border-radius:40px;background:var(--wine);color:var(--cream);text-decoration:none;border:1px solid var(--gold);font-family:inherit;font-size:1rem;letter-spacing:.08em;cursor:pointer;margin:6px}
+.btn.gold{background:var(--gold);color:var(--wine);font-weight:600}
+.btn:hover{filter:brightness(1.1)}
+.mapbox{position:relative;width:100%;height:360px;margin:18px 0;border:1px solid var(--gold);border-radius:14px;overflow:hidden;background:#f4ead2;display:flex;align-items:center;justify-content:center;color:var(--wine)}
+.mapbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+#count{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+#count div{min-width:78px;padding:14px 8px;border:1px solid var(--gold);border-radius:12px}
+#count strong{display:block;font-size:2.2rem;color:var(--gold2);font-weight:500}
+#count small{letter-spacing:.2em;text-transform:uppercase;font-size:.7rem}
+form{text-align:left;display:grid;gap:12px;margin-top:10px}
+label{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:var(--wine)}
+input,textarea,select{width:100%;padding:11px 14px;border:1px solid var(--gold);border-radius:10px;font:inherit;background:var(--cream);color:var(--ink)}
+.msg{margin-top:10px;color:var(--wine);font-weight:600}
+footer{background:var(--wine);color:var(--gold2);text-align:center;padding:34px 20px;font-size:.95rem}
+.fade{opacity:0;transform:translateY(18px);transition:.8s}.fade.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="ganesh">|| Shree Ganeshaya Namah ||</div>
+  <div class="small">Together with their families</div>
+  <h1>Kishor <span>&</span> Sajitha</h1>
+  <div class="small">invite you to their wedding reception</div>
+  <div class="when">Sunday, 10 January 2027 · 7:00 PM onwards</div>
+  <div class="when" style="font-size:1rem;opacity:.85">The Ocean Pearl, Mangaluru</div>
+  <a class="down" href="#details">Scroll ↓</a>
+</header>
+
+<section id="countdown" class="dark"><div class="wrap fade">
+  <h2>Counting down</h2><div class="rule"></div>
+  <div id="count"></div>
+  <p id="countmsg" style="margin-top:18px"></p>
+  <a class="btn gold" id="ics" href="#">Add to Calendar</a>
+</div></section>
+
+<!-- OUR STORY & FAMILIES (hidden for now)
+<section id="about"><div class="wrap fade">
+  <h2>Our Story & Families</h2><div class="rule"></div>
+  <div class="card">
+    <p><b>Kishor</b> & <b>Sajitha</b> are delighted to begin their new life together, and would be honoured by your presence and blessings as they celebrate with family and friends.</p>
+    <div class="grid" style="margin-top:20px">
+      <div><b>Groom's Family</b><p id="groomFam"></p></div>
+      <div><b>Bride's Family</b><p id="brideFam"></p></div>
+    </div>
+  </div>
+</div></section>
+-->
+
+<section id="details" class="alt"><div class="wrap fade">
+  <h2>Date, Time & Venue</h2><div class="rule"></div>
+  <div class="grid">
+    <div class="card"><b>Date</b><p>Sunday<br>10 January 2027</p></div>
+    <div class="card"><b>Time</b><p>7:00 PM<br>onwards</p></div>
+    <div class="card"><b>Venue</b><p>The Ocean Pearl<br><small>Navabharath Circle, Kodailbail, Mangaluru, Karnataka 575003</small></p></div>
+  </div>
+  <p style="margin-top:20px;font-size:1.25rem"><em>Join us for an evening of joy, blessings and good food.</em></p>
+</div></section>
+
+<section id="map"><div class="wrap">
+  <h2>Find Us</h2><div class="rule"></div>
+  <div class="mapbox"><a id="mapfallback" target="_blank" rel="noopener" href="#" style="color:var(--wine);text-align:center;padding:20px">📍 The Ocean Pearl, Kodailbail, Mangaluru<br><u>Tap to open in Google Maps</u></a><iframe allowfullscreen referrerpolicy="strict-origin-when-cross-origin" title="Map to The Ocean Pearl, Mangaluru"
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3889.505194277136!2d74.8405148!3d12.875203599999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba35a4fecc2654f%3A0x100f75e680494323!2sThe%20Ocean%20Pearl!5e0!3m2!1sen!2sin!4v1796744065942!5m2!1sen!2sin"></iframe></div>
+  <a class="btn" id="dir" target="_blank" rel="noopener" href="#">Open in Google Maps</a>
+</div></section>
+
+<section id="rsvp" class="dark"><div class="wrap fade">
+  <h2>RSVP</h2><div class="rule"></div>
+  <p>Kindly let us know if you can join us, so we can host you well.</p>
+  <a class="btn gold" id="rsvpBtn" target="_blank" rel="noopener" href="#">RSVP Now</a>
+</div></section>
+
+<section id="photos"><div class="wrap fade">
+  <h2>Share the Moments</h2><div class="rule"></div>
+  <div class="card">
+    <p style="font-size:1.35rem"><em>Captured a beautiful moment? Share it with us!</em></p>
+    <p style="margin:10px 0 16px">Upload your photos and videos from the reception to our shared album.</p>
+    <a class="btn gold" id="driveBtn" target="_blank" rel="noopener" href="#">Upload to Google Drive</a>
+    <a class="btn" id="driveView" target="_blank" rel="noopener" href="#">View Album</a>
+  </div>
+</div></section>
+
+<section id="note" class="alt"><div class="wrap fade">
+  <h2>A Note for Us</h2><div class="rule"></div>
+  <div class="card">
+    <form id="noteForm">
+      <div><label for="n">Your name</label><input id="n" required></div>
+      <div><label for="m">Your wishes / feedback / note for us</label><textarea id="m" rows="4" required></textarea></div>
+      <button class="btn gold" type="submit">Send with love</button>
+      <div class="msg" id="noteMsg"></div>
+    </form>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap fade">
+  <h2>Contact</h2><div class="rule"></div>
+  <div class="card">
+    <p>For any help or queries, please call or message</p>
+    <p style="font-size:1.6rem;color:var(--wine);margin:6px 0"><b id="cName"></b></p>
+    <a class="btn" id="call" href="#"></a>
+    <a class="btn gold" id="wa" target="_blank" rel="noopener" href="#">WhatsApp</a>
+  </div>
+  <p style="margin-top:22px"><a class="btn" id="share" href="#">Share this invitation</a></p>
+</div></section>
+
+<footer>
+  <div class="script" style="font-size:2rem">Kishor & Sajitha</div>
+  <div>With love & gratitude · 10 January 2027</div>
+</footer>
+
+<script>
+/* ===== EDIT THESE ===== */
+const CONFIG={
+  contactPhone:"919900569098",           // help & queries
+  contactDisplay:"+91 99005 69098",
+  rsvpPhone:"919869601407",              // RSVP replies go here
+  rsvpUrl:"",                            // Google Form link; if empty, RSVP opens WhatsApp
+  driveUploadUrl:"https://drive.google.com/drive/folders/1pdawKY3zy48fJ1hmKzeFtT15bcY_7jky?usp=sharing",
+  driveViewUrl:"",                       // optional separate view-only link; falls back to upload link
+  formEndpoint:"",                       // optional Formspree URL (https://formspree.io/f/xxxx); if empty, note goes via WhatsApp
+  mapsUrl:"https://share.google/m76s7VprS7puNv3L3",
+  eventISO:"2027-01-10T19:00:00+05:30"
+};
+/* ====================== */
+const $=id=>document.getElementById(id), C=CONFIG;
+$("cName").textContent=C.contactDisplay;
+$("call").textContent="Call"; $("call").href="tel:+"+C.contactPhone;
+const waBase="https://wa.me/"+C.contactPhone+"?text=";
+$("wa").href=waBase+encodeURIComponent("Hi, regarding Kishor & Sajitha's reception.");
+$("rsvpBtn").href=C.rsvpUrl||"https://wa.me/"+C.rsvpPhone+"?text="+encodeURIComponent("Hello! We will be attending Kishor & Sajitha's wedding reception on 10 January 2027.\n\nName: \nNumber of guests: ");
+$("driveBtn").href=C.driveUploadUrl; $("driveView").href=C.driveViewUrl||C.driveUploadUrl;
+$("dir").href=C.mapsUrl; $("mapfallback").href=C.mapsUrl;
+
+const target=new Date(C.eventISO);
+function tick(){
+  let d=target-new Date();
+  if(d<=0){$("count").innerHTML="";$("countmsg").textContent="The celebration is here — see you there!";return}
+  const v=[["Days",Math.floor(d/864e5)],["Hours",Math.floor(d/36e5)%24],["Mins",Math.floor(d/6e4)%60],["Secs",Math.floor(d/1e3)%60]];
+  $("count").innerHTML=v.map(x=>`<div><strong>${x[1]}</strong><small>${x[0]}</small></div>`).join("");
+}
+tick();setInterval(tick,1000);
+
+const ics=["BEGIN:VCALENDAR","VERSION:2.0","BEGIN:VEVENT","UID:reception-kishor-sajitha@invite","DTSTAMP:20261207T000000Z",
+"DTSTART:20270110T133000Z","DTEND:20270110T170000Z","SUMMARY:Kishor & Sajitha - Wedding Reception",
+"LOCATION:The Ocean Pearl\\, Navabharath Circle\\, Kodailbail\\, Mangaluru 575003","END:VEVENT","END:VCALENDAR"].join("\r\n");
+$("ics").href="data:text/calendar;charset=utf-8,"+encodeURIComponent(ics);$("ics").download="reception.ics";
+
+$("noteForm").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const n=$("n").value,m=$("m").value,out=$("noteMsg");
+  if(C.formEndpoint){
+    try{const r=await fetch(C.formEndpoint,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({name:n,message:m})});
+      if(r.ok){out.textContent="Thank you! Your note reached us ❤";e.target.reset();return}}catch(_){}
+    out.textContent="Could not send. Please try again.";
+  }else{
+    window.open(waBase+encodeURIComponent("Note for Kishor & Sajitha\nFrom: "+n+"\n"+m),"_blank");
+    out.textContent="Thank you! Please tap send in WhatsApp.";
+  }
+});
+
+$("share").addEventListener("click",e=>{
+  e.preventDefault();
+  const data={title:"Kishor & Sajitha · Reception",text:"You're invited! Sunday 10 Jan, 7 PM, The Ocean Pearl, Mangaluru",url:location.href};
+  if(navigator.share)navigator.share(data);else navigator.clipboard.writeText(location.href).then(()=>e.target.textContent="Link copied ✓");
+});
+
+const io=new IntersectionObserver(es=>es.forEach(x=>x.isIntersecting&&x.target.classList.add("in")),{threshold:.15});
+document.querySelectorAll(".fade").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
