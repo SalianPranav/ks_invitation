@@ -23,6 +23,9 @@ h2{font-family:'Great Vibes',cursive;font-weight:400;font-size:2.6rem;color:var(
 .hero:before{content:"";position:absolute;inset:14px;border:1.5px solid var(--gold);border-radius:200px 200px 12px 12px;pointer-events:none}
 .hero .ganesh{color:var(--gold2);letter-spacing:.08em;margin-bottom:28px}
 .hero .small{letter-spacing:.3em;text-transform:uppercase;font-size:.8rem;color:var(--gold2)}
+.hero .invite{font-size:1.3rem;letter-spacing:.06em;color:var(--gold2);text-align:center;line-height:1.5;font-style:italic}
+.hero .small{text-align:center}
+@media(max-width:480px){.hero .small{letter-spacing:.18em;font-size:.72rem}.hero{padding:70px 36px}}
 .hero h1{text-align:center;font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(3.2rem,12vw,6rem);line-height:1.1;margin:14px 0}
 .hero h1 span{color:var(--gold2);font-size:.6em;display:block;text-align:center}
 .hero .when{margin-top:18px;font-size:1.25rem}
@@ -56,7 +59,7 @@ footer{background:var(--wine);color:var(--gold2);text-align:center;padding:34px 
   <div class="ganesh">|| Shree Ganeshaya Namah ||</div>
   <div class="small">Together with their families</div>
   <h1>Kishor <span>&</span> Sajitha</h1>
-  <div class="small">invite you to their wedding reception</div>
+  <div class="invite">invite you to their<br>wedding reception</div>
   <div class="when">Sunday, 10 January 2027 · 7:00 PM onwards</div>
   <div class="when" style="font-size:1rem;opacity:.85">The Ocean Pearl, Mangaluru</div>
   <a class="down" href="#details">Scroll ↓</a>
@@ -146,9 +149,9 @@ footer{background:var(--wine);color:var(--gold2);text-align:center;padding:34px 
 <script>
 /* ===== EDIT THESE ===== */
 const CONFIG={
-  contactPhone:"919900569098",           // help & queries
+  contactPhone:"919900569098",           // shown for calls only
   contactDisplay:"+91 99005 69098",
-  rsvpPhone:"919869601407",              // RSVP replies go here
+  rsvpPhone:"919869601407",              // ALL WhatsApp messages (RSVP, notes, WhatsApp button) go here
   rsvpUrl:"",                            // Google Form link; if empty, RSVP opens WhatsApp
   driveUploadUrl:"https://drive.google.com/drive/folders/1pdawKY3zy48fJ1hmKzeFtT15bcY_7jky?usp=sharing",
   driveViewUrl:"",                       // optional separate view-only link; falls back to upload link
@@ -160,7 +163,7 @@ const CONFIG={
 const $=id=>document.getElementById(id), C=CONFIG;
 $("cName").textContent=C.contactDisplay;
 $("call").textContent="Call"; $("call").href="tel:+"+C.contactPhone;
-const waBase="https://wa.me/"+C.contactPhone+"?text=";
+const waBase="https://wa.me/"+C.rsvpPhone+"?text=";
 $("wa").href=waBase+encodeURIComponent("Hi, regarding Kishor & Sajitha's reception.");
 $("rsvpBtn").href=C.rsvpUrl||"https://wa.me/"+C.rsvpPhone+"?text="+encodeURIComponent("Hello! We will be attending Kishor & Sajitha's wedding reception on 10 January 2027.\n\nName: \nNumber of guests: ");
 $("driveBtn").href=C.driveUploadUrl; $("driveView").href=C.driveViewUrl||C.driveUploadUrl;
