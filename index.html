@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kishor & Sajitha · Wedding Reception</title>
 <meta name="description" content="You are cordially invited to the wedding reception of Kishor & Sajitha — Sunday, 10 January, The Ocean Pearl, Mangaluru.">
+<meta property="og:image" content="https://ksinvitation.vercel.app/invitation.jpg">
 <meta property="og:title" content="Kishor & Sajitha · Wedding Reception">
 <meta property="og:description" content="Sunday, 10 January · 7:00 PM onwards · The Ocean Pearl, Mangaluru">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,7 +14,7 @@
 :root{--wine:#5a0f1e;--wine2:#7a1a2e;--gold:#c9a24b;--gold2:#e6c978;--cream:#fbf5e6;--ink:#3a1a20}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
-body{font-family:'Cormorant Garamond',serif;font-size:19px;color:var(--ink);background:var(--cream);line-height:1.6}
+body{font-family:'Cormorant Garamond',serif;font-variant-numeric:lining-nums;font-feature-settings:'lnum' 1;font-size:19px;color:var(--ink);background:var(--cream);line-height:1.6}
 .script{font-family:'Great Vibes',cursive;font-weight:400}
 section{padding:64px 20px;text-align:center}
 .wrap{max-width:720px;margin:auto}
@@ -49,7 +50,14 @@ form{text-align:left;display:grid;gap:12px;margin-top:10px}
 label{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:var(--wine)}
 input,textarea,select{width:100%;padding:11px 14px;border:1px solid var(--gold);border-radius:10px;font:inherit;background:var(--cream);color:var(--ink)}
 .msg{margin-top:10px;color:var(--wine);font-weight:600}
-footer{background:var(--wine);color:var(--gold2);text-align:center;padding:34px 20px;font-size:.95rem}
+footer{position:relative;background:var(--wine);color:var(--gold2);text-align:center;padding:34px 20px 58px;font-size:.95rem}
+.corner{position:absolute;bottom:12px;font-size:.78rem;letter-spacing:.04em;color:var(--gold2);text-decoration:none}
+.save{left:14px;padding:3px 11px;border:1px solid rgba(201,162,75,.55);border-radius:20px}
+.wm{right:14px;opacity:.55;font-style:italic;cursor:pointer;background:none;border:0;font-family:inherit}
+.wm:hover{opacity:1}
+#pnum{display:none;position:absolute;right:14px;bottom:40px;background:var(--wine2);border:1px solid var(--gold);border-radius:10px;padding:6px 12px;font-size:.9rem}
+#pnum a{color:var(--gold2);text-decoration:none}
+
 .fade{opacity:0;transform:translateY(18px);transition:.8s}.fade.in{opacity:1;transform:none}
 </style>
 </head>
@@ -61,8 +69,8 @@ footer{background:var(--wine);color:var(--gold2);text-align:center;padding:34px 
   <h1>Kishor <span>&</span> Sajitha</h1>
   <div class="invite">invite you to their<br>wedding reception</div>
   <div class="when">Sunday, 10 January 2027 · 7:00 PM onwards</div>
-  <div class="when" style="font-size:1rem;opacity:.85">The Ocean Pearl, Mangaluru</div>
-  <a class="down" href="#details">Scroll ↓</a>
+  <div class="when" style="font-size:1rem;opacity:.85">The Ocean Pearl Hotel, Mangaluru</div>
+  <a class="down" href="#countdown">Scroll ↓</a>
 </header>
 
 <section id="countdown" class="dark"><div class="wrap fade">
@@ -90,9 +98,10 @@ footer{background:var(--wine);color:var(--gold2);text-align:center;padding:34px 
   <div class="grid">
     <div class="card"><b>Date</b><p>Sunday<br>10 January 2027</p></div>
     <div class="card"><b>Time</b><p>7:00 PM<br>onwards</p></div>
-    <div class="card"><b>Venue</b><p>The Ocean Pearl<br><small>Navabharath Circle, Kodailbail, Mangaluru, Karnataka 575003</small></p></div>
+    <div class="card"><b>Venue</b><p>The Ocean Pearl<br><span style="color:var(--wine);font-size:1.05rem;letter-spacing:.06em"><strong>PACIFIC HALL 02</strong> · Second Floor</span><br><small>Navabharath Circle, Kodailbail, Mangaluru, Karnataka 575003</small></p></div>
   </div>
-  <p style="margin-top:20px;font-size:1.25rem"><em>We kindly request you to join us by 7:30 PM to be part of the celebrations. Dinner will be served following the celebrations.</em></p>
+  <p style="margin-top:20px;font-size:1.25rem"><em>Join us for an evening of joy, blessings and good food.</em></p>
+  <p style="margin-top:6px;font-size:1.15rem">We warmly request you to grace us with your presence promptly at <b style="color:var(--wine)">7:00 PM</b>, so that we may begin the celebrations together.</p>
 </div></section>
 
 <section id="map"><div class="wrap">
@@ -108,14 +117,16 @@ footer{background:var(--wine);color:var(--gold2);text-align:center;padding:34px 
   <a class="btn gold" id="rsvpBtn" target="_blank" rel="noopener" href="#">RSVP Now</a>
 </div></section>
 
-<section id="photos"><div class="wrap fade">
-  <h2>Share the Moments</h2><div class="rule"></div>
+<section id="contact"><div class="wrap fade">
+  <h2>Contact</h2><div class="rule"></div>
   <div class="card">
-    <p style="font-size:1.35rem"><em>Captured a beautiful moment? Share it with us!</em></p>
-    <p style="margin:10px 0 16px">Upload your photos and videos from the reception to our shared album.</p>
-    <a class="btn gold" id="driveBtn" target="_blank" rel="noopener" href="#">Upload to Google Drive</a>
-    <a class="btn" id="driveView" target="_blank" rel="noopener" href="#">View Album</a>
+    <p>For any help or queries, please call or message</p>
+    <p style="font-size:1.6rem;color:var(--wine);margin:6px 0"><a id="cName" href="#" style="color:inherit;text-decoration:none;font-weight:700"></a><br><a id="cName2" href="#" style="color:inherit;text-decoration:none;font-weight:700"></a></p>
+    <p style="font-size:.9rem;opacity:.8;margin-bottom:8px">Tap a number to call</p>
+    <a class="btn" id="call" href="#"></a>
+    <a class="btn gold" id="wa" target="_blank" rel="noopener" href="#">WhatsApp</a>
   </div>
+  <p style="margin-top:22px"><a class="btn" id="share" href="#">Share this invitation</a></p>
 </div></section>
 
 <section id="note" class="alt"><div class="wrap fade">
@@ -130,20 +141,22 @@ footer{background:var(--wine);color:var(--gold2);text-align:center;padding:34px 
   </div>
 </div></section>
 
-<section id="contact"><div class="wrap fade">
-  <h2>Contact</h2><div class="rule"></div>
+<section id="photos"><div class="wrap fade">
+  <h2>Share the Moments</h2><div class="rule"></div>
   <div class="card">
-    <p>For any help or queries, please call or message</p>
-    <p style="font-size:1.6rem;color:var(--wine);margin:6px 0"><b id="cName"></b></p>
-    <a class="btn" id="call" href="#"></a>
-    <a class="btn gold" id="wa" target="_blank" rel="noopener" href="#">WhatsApp</a>
+    <p style="font-size:1.35rem"><em>Captured a beautiful moment? Share it with us!</em></p>
+    <p style="margin:10px 0 16px">Upload your photos and videos from the reception to our shared album.</p>
+    <a class="btn gold" id="driveBtn" target="_blank" rel="noopener" href="#">Upload to Google Drive</a>
+    <a class="btn" id="driveView" target="_blank" rel="noopener" href="#">View Album</a>
   </div>
-  <p style="margin-top:22px"><a class="btn" id="share" href="#">Share this invitation</a></p>
 </div></section>
 
 <footer>
   <div class="script" style="font-size:2rem">Kishor & Sajitha</div>
   <div>With love & gratitude · 10 January 2027</div>
+  <a class="corner save" href="invitation.jpg" download="Kishor-Sajitha-Reception-Invitation.jpg">⬇ Save Invitation</a>
+  <button class="corner wm" id="wm" type="button">by Pranav S</button>
+  <div id="pnum"><a href="tel:+919869601407">+91 98696 01407</a></div>
 </footer>
 
 <script>
@@ -151,6 +164,8 @@ footer{background:var(--wine);color:var(--gold2);text-align:center;padding:34px 
 const CONFIG={
   contactPhone:"919900569098",           // shown for calls only
   contactDisplay:"+91 99005 69098",
+  contactPhone2:"919969296236",
+  contactDisplay2:"+91 99692 96236",
   rsvpPhone:"919869601407",              // ALL WhatsApp messages (RSVP, notes, WhatsApp button) go here
   rsvpUrl:"",                            // Google Form link; if empty, RSVP opens WhatsApp
   driveUploadUrl:"https://drive.google.com/drive/folders/1pdawKY3zy48fJ1hmKzeFtT15bcY_7jky?usp=sharing",
@@ -161,8 +176,9 @@ const CONFIG={
 };
 /* ====================== */
 const $=id=>document.getElementById(id), C=CONFIG;
-$("cName").textContent=C.contactDisplay;
-$("call").textContent="Call"; $("call").href="tel:+"+C.contactPhone;
+$("cName").textContent=C.contactDisplay; $("cName").href="tel:+"+C.contactPhone;
+$("cName2").textContent=C.contactDisplay2; $("cName2").href="tel:+"+C.contactPhone2;
+$("call").textContent="Call Now"; $("call").href="tel:+"+C.contactPhone;
 const waBase="https://wa.me/"+C.rsvpPhone+"?text=";
 $("wa").href=waBase+encodeURIComponent("Hi, regarding Kishor & Sajitha's reception.");
 $("rsvpBtn").href=C.rsvpUrl||"https://wa.me/"+C.rsvpPhone+"?text="+encodeURIComponent("Hello! We will be attending Kishor & Sajitha's wedding reception on 10 January 2027.\n\nName: \nNumber of guests: ");
@@ -201,6 +217,9 @@ $("share").addEventListener("click",e=>{
   const data={title:"Kishor & Sajitha · Reception",text:"You're invited! Sunday 10 Jan, 7 PM, The Ocean Pearl, Mangaluru",url:location.href};
   if(navigator.share)navigator.share(data);else navigator.clipboard.writeText(location.href).then(()=>e.target.textContent="Link copied ✓");
 });
+
+$("wm").addEventListener("click",e=>{e.stopPropagation();const p=$("pnum");p.style.display=p.style.display==="block"?"none":"block"});
+document.addEventListener("click",()=>{$("pnum").style.display="none"});
 
 const io=new IntersectionObserver(es=>es.forEach(x=>x.isIntersecting&&x.target.classList.add("in")),{threshold:.15});
 document.querySelectorAll(".fade").forEach(el=>io.observe(el));
