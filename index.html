@@ -157,7 +157,7 @@ footer{position:relative;background:var(--wine);color:var(--gold2);text-align:ce
 
   <!-- <a class="corner save" href="invitation.jpg" download="Kishor-Sajitha-Reception-Invitation.jpg">⬇ Save Invitation</a> -->
 
-  <div class="corner wm" id="wm" style="font-size:0.6rem; opacity:0.7; border-top:1px solid #ccc; padding-top:4px;">
+  <div class="corner wm" id="wm">
     by Pranav Salian
   </div>
 
@@ -165,6 +165,24 @@ footer{position:relative;background:var(--wine);color:var(--gold2);text-align:ce
     <a href="tel:+919869601407">+91 98696 01407</a>
   </div>
 </footer>
+
+<style>
+  .wm {
+    border-top: 1px solid #ccc;
+    padding-top: 4px;
+    font-size: 0.65rem;
+    opacity: 0.7;
+  }
+
+  @media (max-width: 600px) {
+    .wm {
+      font-size: 0.4rem !important;
+      opacity: 0.12 !important;
+      border-top-color: transparent;
+      padding-top: 2px;
+    }
+  }
+</style>
 
 <script>
 /* ===== EDIT THESE ===== */
